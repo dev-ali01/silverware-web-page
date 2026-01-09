@@ -30,12 +30,12 @@ const Navbar = () => {
 // Sub-component to avoid code repetition
 export const SocialIcons = ({ size, stroke }) => (
   <>
-    {/* <a
-      href="tel:sales@tabco-lb.com"
+    <a
+      href="tel:+9613611992"
       className="text-[#7D6B4F] hover:text-[#C5A059] transition-all duration-300"
     >
       <Phone size={size} strokeWidth={stroke} />
-    </a> */}
+    </a>
     <a
       href="mailto:sales@tabco-lb.com"
       className="text-[#7D6B4F] hover:text-[#C5A059] transition-all duration-300"
